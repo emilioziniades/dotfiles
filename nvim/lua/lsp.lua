@@ -56,6 +56,11 @@ local language_servers = {
 		handlers = {
 			["textDocument/definition"] = require("csharpls_extended").handler,
 		},
+		settings = {
+			csharp = {
+				analyzersEnabled = true,
+			},
+		},
 	},
 	lua_ls = {
 		on_init = function(client)
