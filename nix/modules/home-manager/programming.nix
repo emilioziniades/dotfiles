@@ -171,7 +171,7 @@ in
     (mkIf cfg.elixir.enable {
       home.packages = with pkgs; [
         beamPackages.elixir
-        beamPackages.elixir-ls
+        beamPackages.expert
       ];
     })
   ];
